@@ -4,9 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Language Translator</title>
-<!-- ?v=4 cache-buster: restyled dark theme — forces a fresh copy
-     of the CSS and JS after the redesign. -->
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=4">
+<!-- Poppins font: new look for the final version. Falls back to
+     Segoe UI / Arial if the font cannot load (e.g. offline). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- ?v=5 cache-buster: final combined version (dark theme + Poppins
+     + Edge TTS/gTTS speech) — forces a fresh copy of the CSS and JS. -->
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=5">
 </head>
 <body>
 <div class="container">
@@ -72,6 +77,6 @@
   </main>
   <footer><p>Language Translator | Python + Flask + DeepL, Google &amp; MyMemory</p></footer>
 </div>
-<script src="{{ url_for('static', filename='script.js') }}?v=4"></script>
+<script src="{{ url_for('static', filename='script.js') }}?v=5"></script>
 </body>
 </html>
