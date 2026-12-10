@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: language-translation-tool
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    healthCheckPath: /health
+    envVars:
+      - key: DEEPL_API_KEY
+        sync: false

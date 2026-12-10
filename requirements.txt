@@ -1,0 +1,8 @@
+Flask
+requests
+python-dotenv
+langdetect
+gunicorn
+deep-translator
+edge-tts
+gtts

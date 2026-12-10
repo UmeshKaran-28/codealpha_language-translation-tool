@@ -1,0 +1,31 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: linear-gradient(135deg, #e0e7ff, #f5f3ff); min-height: 100vh; padding: 40px 15px; color: #1e293b; }
+.container { max-width: 1000px; margin: auto; }
+header { text-align: center; margin-bottom: 35px; }
+header h1 { font-size: 34px; color: #4338ca; margin-bottom: 10px; }
+header p { color: #64748b; font-size: 16px; }
+.translator { background: white; padding: 30px; border-radius: 18px; box-shadow: 0 10px 35px rgba(0,0,0,0.08); }
+.language-bar { display: flex; align-items: end; justify-content: space-between; gap: 15px; margin-bottom: 25px; }
+.language-select { flex: 1; }
+.language-select label, .text-panel label { display: block; font-weight: 600; margin-bottom: 10px; color: #334155; }
+select { width: 100%; padding: 13px; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 15px; background: #f8fafc; cursor: pointer; }
+/* Editable language boxes: same look as the old dropdowns, but
+   the user can type in them. The datalist gives the dropdown list. */
+.language-select input { width: 100%; padding: 13px; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 15px; background: #f8fafc; font-family: inherit; color: #1e293b; }
+.language-select input:focus { outline: 2px solid #4f46e5; outline-offset: 1px; border-color: #4f46e5; }
+.hint { color: #64748b; font-size: 13px; margin: -10px 0 20px; }
+.panel-actions { display: flex; gap: 8px; }
+.swap-btn { width: 45px; height: 45px; border: none; border-radius: 50%; background: #e0e7ff; color: #4338ca; font-size: 22px; cursor: pointer; }
+.swap-btn:hover { background: #c7d2fe; }
+.text-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.text-panel { border: 1px solid #cbd5e1; border-radius: 12px; padding: 15px; min-width: 0; }
+textarea { width: 100%; height: 190px; border: none; outline: none; resize: vertical; font-size: 16px; font-family: inherit; line-height: 1.6; }
+.output-text { min-height: 190px; overflow-wrap: anywhere; white-space: pre-wrap; font-size: 16px; line-height: 1.6; color: #334155; }
+.panel-footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 12px; color: #64748b; font-size: 12px; gap: 8px; }
+.small-btn { border: none; background: #e0e7ff; color: #4338ca; padding: 8px 13px; border-radius: 7px; cursor: pointer; font-weight: 600; }
+.translate-btn { width: 100%; margin-top: 25px; padding: 15px; background: #4f46e5; color: white; border: none; border-radius: 10px; font-size: 17px; font-weight: 600; cursor: pointer; }
+.translate-btn:hover { background: #3730a3; }
+.translate-btn:disabled { opacity: 0.65; cursor: not-allowed; }
+#status { text-align: center; margin-top: 15px; font-size: 14px; color: #475569; min-height: 20px; }
+footer { text-align: center; margin-top: 25px; color: #64748b; font-size: 13px; }
+@media (max-width: 650px) { .translator { padding: 18px; } .text-panels { grid-template-columns: 1fr; } .language-bar { flex-wrap: wrap; } header h1 { font-size: 26px; } }
